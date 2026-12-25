@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/halilozel1903/TVProfilePicker/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/TVProfilePicker/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
+  <img src="https://img.shields.io/badge/Swift-6.2%2B-F05138?logo=swift&logoColor=white" alt="Swift 6.2 or newer">
   <img src="https://img.shields.io/badge/tvOS-17%2B-000000?logo=apple" alt="tvOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-focus%20engine-0A84FF" alt="SwiftUI and the tvOS focus engine">
   <img src="https://img.shields.io/badge/SPM-compatible-brightgreen" alt="Swift Package Manager">
@@ -65,7 +65,7 @@ Or add it to `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/halilozel1903/TVProfilePicker", from: "1.0.0")
+    .package(url: "https://github.com/halilozel1903/TVProfilePicker", from: "1.1.0")
 ],
 targets: [
     .target(name: "MyTVApp", dependencies: ["TVProfilePicker"])
@@ -217,7 +217,7 @@ Run `ProfilesTV` on an Apple TV simulator. Launch with `-screenshot picker|pin|e
 
 ## Requirements
 
-- Xcode 26 or later (Swift 6.2 toolchain)
+- Xcode 26 or later (Swift 6.2 or newer); built and tested with Xcode 27 and Swift 6.4
 - tvOS 17+ (macOS 14+ only to run the tests; the views are made for Apple TV)
 
 ## Contributing
